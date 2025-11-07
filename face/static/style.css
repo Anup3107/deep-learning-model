@@ -1,0 +1,15 @@
+body {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+h1 {
+  margin: 20px;
+}
+.video img {
+  border: 2px solid #fff;
+  border-radius: 10px;
+  width: 720px;
+  height: auto;
+}
